@@ -1,5 +1,6 @@
 
 Book references:
-*Dan Dennett
-*Tannenbaum
-*From NAND to Tetris
+
+* Dan Dennett
+* Tannenbaum
+* From NAND to Tetris
