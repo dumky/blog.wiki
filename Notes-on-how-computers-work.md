@@ -7,8 +7,9 @@ Veritasium video on transistors (50 atoms of isolating silicon, 1B transistors i
 Feynman on nanomachines
 
 [How CPUs work](https://www.youtube.com/watch?v=cNN_tTXABUA) (10 min Youtube)
+[How a CPU is made](https://www.youtube.com/watch?v=qm67wbB5GmI)
 
-Book references:
+# Book references:
 
 * Dan Dennett
 * Tannenbaum
