@@ -3,6 +3,9 @@ This computer only processes numbers. How does it process text?
 
 How does the computer work with a keyboard and screen?
 
+Veritasium video on transistors (50 atoms of isolating silicon, 1B transistors in a chip, nano scale).
+Feynman on nanomachines
+
 Book references:
 
 * Dan Dennett
