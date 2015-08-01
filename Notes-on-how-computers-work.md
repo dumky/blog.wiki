@@ -11,4 +11,4 @@ Book references:
 * Dan Dennett
 * Tannenbaum
 * From NAND to Tetris
-* (But How Do It Know?)[http://buthowdoitknow.com/]
+* [But How Do It Know?](http://buthowdoitknow.com/)
